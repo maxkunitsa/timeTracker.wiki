@@ -13,3 +13,12 @@ Parameters should be sent:
 | firstName | User's first name    |
 | lastName  | User's last name     |
 
+Example: 
+```javascript
+{
+    email: 'demo@my.domain',
+    password: 'demo',
+    firstName: 'John',
+    lastName: 'Doe'
+}
+```
