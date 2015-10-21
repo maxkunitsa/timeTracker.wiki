@@ -1,5 +1,3 @@
-#### Registration
-
 Registering user in the system. 
 
 ```
