@@ -1,5 +1,5 @@
 - REST API
   - User Management
-    - Registration
+    - [Registration](User-Registration.md)
     - Authorization
     
