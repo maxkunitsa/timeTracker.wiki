@@ -4,7 +4,7 @@ Registering user in the system.
 POST    /users/register
 ```
 
-Parameters should be sent: 
+Parameters: 
 
 |    Name   |     Description      |
 |-----------|----------------------|
@@ -13,12 +13,16 @@ Parameters should be sent:
 | firstName | User's first name    |
 | lastName  | User's last name     |
 
-Example: 
+Response (example): 
 ```javascript
 {
-    email: 'demo@my.domain',
-    password: 'demo',
-    firstName: 'John',
-    lastName: 'Doe'
+    code: 0,
+    message: 'Registration successful',
+    data: {
+        id: '507f1f77bcf86cd799439011',
+        email: 'john@doe.name',
+        firstName: 'John',
+        lastName: 'Doe'
+    }
 }
 ```
