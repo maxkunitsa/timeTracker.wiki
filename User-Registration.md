@@ -3,8 +3,8 @@ Registering user in the system.
 ```
 POST    /users/register
 ```
-
-Parameters: 
+--
+#####Parameters: 
 
 |    Name   |     Description      |
 |-----------|----------------------|
@@ -13,7 +13,8 @@ Parameters:
 | firstName | User's first name    |
 | lastName  | User's last name     |
 
-Response (example): 
+--
+#####Response (example): 
 ```javascript
 {
     code: 0,
