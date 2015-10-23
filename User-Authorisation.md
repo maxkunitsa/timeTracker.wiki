@@ -20,7 +20,7 @@ In case of fail there will be specific code and localised message.
 ```javascript
 {
     code: 0,
-    message: 'Registration successful',
+    message: 'Authentication successful',
     data: {
         id: '507f1f77bcf86cd799439011',
         email: 'john@doe.name',
