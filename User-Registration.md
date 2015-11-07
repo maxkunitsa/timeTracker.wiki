@@ -4,7 +4,7 @@ Registering user in the system.
 POST    /users/register
 ```
 --
-#####Parameters: 
+#####Parameters
 
 |    Name   |     Description      |
 |-----------|----------------------|
@@ -14,16 +14,20 @@ POST    /users/register
 | lastName  | User's last name     |
 
 --
-#####Response (example): 
+#####Response Example (success) 
 ```javascript
 {
-    code: 0,
-    message: 'Registration successful',
-    data: {
-        id: '507f1f77bcf86cd799439011',
-        email: 'john@doe.name',
-        firstName: 'John',
-        lastName: 'Doe'
-    }
+  "id": "563e5d3d64cb5c935d44bec4",
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "demo@account.ok"
+}
+```
+
+--
+#####Response Example (error message) 
+```javascript
+{
+  "message": "User with email demo@account.ok already exists"
 }
 ```
