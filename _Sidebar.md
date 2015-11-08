@@ -1,7 +1,7 @@
 - REST API
   - User Management
     - [Registration](User-Registration)
-    - [Authorisation](User-Authorisation)
+    - [Authorisation](User-Authentication)
   - Workspace Management
   - Project Management
   - Task Management
