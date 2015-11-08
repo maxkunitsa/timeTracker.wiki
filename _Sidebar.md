@@ -7,5 +7,5 @@
     - [Getting project details](ProjectsDetailsById)
     - Updating project details
     - [Creating a new project](ProjectsCreateNew)
-    - Deleting a project
+    - [Deleting a project](ProjectsDeleteById)
     
