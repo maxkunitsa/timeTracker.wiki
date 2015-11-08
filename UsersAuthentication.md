@@ -7,7 +7,8 @@ POST    /users/login
 ```
 
 In our case email should be used as username.
-For more information please refer [wikipedia](https://en.wikipedia.org/wiki/Basic_access_authentication#Client_side)
+
+For more information please refer [wikipedia](https://en.wikipedia.org/wiki/Basic_access_authentication#Client_side).
 
 --
 #####Response Example (success) 
