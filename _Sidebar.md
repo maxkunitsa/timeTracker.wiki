@@ -1,13 +1,13 @@
 - REST API
   - User Management
-    - [Registration](User-Registration)
-    - [Authorisation](User-Authentication)
+    - [Registration](UsersRegistration)
+    - [Authorisation](UsersAuthentication)
   - Workspace Management
   - Project Management
-    - [Listing projects](Project-List-All)
+    - [Listing projects](ProjectsListAllAvailable)
     - Getting project details
     - Updating project details
-    - [Creating a new project](Project-Create-New)
+    - [Creating a new project](ProjectsCreateNew)
     - Deleting a project
     
   - Task Management

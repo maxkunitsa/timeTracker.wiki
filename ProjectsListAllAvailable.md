@@ -1,3 +1,5 @@
+#Listing available projects
+
 Returns all available projects as array of objects. 
 
 *Note: Authentication required*

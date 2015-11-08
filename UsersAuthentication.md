@@ -1,3 +1,5 @@
+#User Authentication
+
 Authenticates user in the system with help of Basic Access Authentication mechanism. 
 
 ```
