@@ -8,4 +8,6 @@
     - Updating project details
     - [Creating a new project](ProjectsCreateNew)
     - [Deleting a project](ProjectsDeleteById)
-    
+  - Task Management
+    - [Listing tasks by a project](TasksListByProject)
+    - [Creating a new task](TasksCreateNew)
