@@ -11,3 +11,4 @@
   - Task Management
     - [Listing tasks by a project](TasksListByProject)
     - [Creating a new task](TasksCreateNew)
+    - [Deleting a task](TasksDeleteById)
